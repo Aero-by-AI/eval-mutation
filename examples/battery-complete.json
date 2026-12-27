@@ -1,0 +1,62 @@
+[
+ {
+  "prompt": "city of france",
+  "expect": "paris",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of spain",
+  "expect": "madrid",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of italy",
+  "expect": "rome",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of japan",
+  "expect": "tokyo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "child of dog",
+  "expect": "puppy",
+  "group": "young"
+ },
+ {
+  "prompt": "child of cat",
+  "expect": "kitten",
+  "group": "young"
+ },
+ {
+  "prompt": "child of cow",
+  "expect": "calf",
+  "group": "young"
+ },
+ {
+  "prompt": "child of horse",
+  "expect": "foal",
+  "group": "young"
+ },
+ {
+  "prompt": "reverse of hot",
+  "expect": "cold",
+  "group": "opposites"
+ },
+ {
+  "prompt": "reverse of big",
+  "expect": "small",
+  "group": "opposites"
+ },
+ {
+  "prompt": "reverse of up",
+  "expect": "down",
+  "group": "opposites"
+ },
+ {
+  "prompt": "reverse of fast",
+  "expect": "slow",
+  "group": "opposites"
+ }
+]

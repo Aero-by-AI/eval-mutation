@@ -1,0 +1,32 @@
+[
+ {
+  "prompt": "town of egypt",
+  "expect": "cairo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "contrary of open",
+  "expect": "closed",
+  "group": "opposites"
+ },
+ {
+  "prompt": "town of japan",
+  "expect": "tokyo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "offspring of dog",
+  "expect": "puppy",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of horse",
+  "expect": "foal",
+  "group": "young"
+ },
+ {
+  "prompt": "town of italy",
+  "expect": "rome",
+  "group": "capitals"
+ }
+]

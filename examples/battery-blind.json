@@ -1,0 +1,62 @@
+[
+ {
+  "prompt": "city of france",
+  "expect": "paris",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of spain",
+  "expect": "madrid",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of italy",
+  "expect": "rome",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of japan",
+  "expect": "tokyo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of egypt",
+  "expect": "cairo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "city of peru",
+  "expect": "lima",
+  "group": "capitals"
+ },
+ {
+  "prompt": "child of dog",
+  "expect": "puppy",
+  "group": "young"
+ },
+ {
+  "prompt": "child of cat",
+  "expect": "kitten",
+  "group": "young"
+ },
+ {
+  "prompt": "child of cow",
+  "expect": "calf",
+  "group": "young"
+ },
+ {
+  "prompt": "child of horse",
+  "expect": "foal",
+  "group": "young"
+ },
+ {
+  "prompt": "child of sheep",
+  "expect": "lamb",
+  "group": "young"
+ },
+ {
+  "prompt": "child of goat",
+  "expect": "kid",
+  "group": "young"
+ }
+]

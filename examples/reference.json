@@ -1,0 +1,182 @@
+[
+ {
+  "prompt": "capital of france",
+  "expect": "paris",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of spain",
+  "expect": "madrid",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of italy",
+  "expect": "rome",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of japan",
+  "expect": "tokyo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of egypt",
+  "expect": "cairo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of peru",
+  "expect": "lima",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of syria",
+  "expect": "damascus",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of kenya",
+  "expect": "nairobi",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of norway",
+  "expect": "oslo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of greece",
+  "expect": "athens",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of poland",
+  "expect": "warsaw",
+  "group": "capitals"
+ },
+ {
+  "prompt": "capital of austria",
+  "expect": "vienna",
+  "group": "capitals"
+ },
+ {
+  "prompt": "baby of dog",
+  "expect": "puppy",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of cat",
+  "expect": "kitten",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of cow",
+  "expect": "calf",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of horse",
+  "expect": "foal",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of sheep",
+  "expect": "lamb",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of goat",
+  "expect": "kid",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of bear",
+  "expect": "cub",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of deer",
+  "expect": "fawn",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of duck",
+  "expect": "duckling",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of hen",
+  "expect": "chick",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of frog",
+  "expect": "tadpole",
+  "group": "young"
+ },
+ {
+  "prompt": "baby of goose",
+  "expect": "gosling",
+  "group": "young"
+ },
+ {
+  "prompt": "opposite of hot",
+  "expect": "cold",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of big",
+  "expect": "small",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of up",
+  "expect": "down",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of fast",
+  "expect": "slow",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of day",
+  "expect": "night",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of open",
+  "expect": "closed",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of wet",
+  "expect": "dry",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of full",
+  "expect": "empty",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of early",
+  "expect": "late",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of hard",
+  "expect": "soft",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of rich",
+  "expect": "poor",
+  "group": "opposites"
+ },
+ {
+  "prompt": "opposite of brave",
+  "expect": "afraid",
+  "group": "opposites"
+ }
+]

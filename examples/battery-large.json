@@ -1,0 +1,242 @@
+[
+ {
+  "prompt": "copy apple",
+  "expect": "apple",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy stone",
+  "expect": "stone",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy river",
+  "expect": "river",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy cloud",
+  "expect": "cloud",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy chair",
+  "expect": "chair",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy bread",
+  "expect": "bread",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy plane",
+  "expect": "plane",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy tiger",
+  "expect": "tiger",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy lemon",
+  "expect": "lemon",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy piano",
+  "expect": "piano",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy train",
+  "expect": "train",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy glass",
+  "expect": "glass",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy ocean",
+  "expect": "ocean",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy wheel",
+  "expect": "wheel",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy knife",
+  "expect": "knife",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy mouse",
+  "expect": "mouse",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy tower",
+  "expect": "tower",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy maple",
+  "expect": "maple",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy coral",
+  "expect": "coral",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy robot",
+  "expect": "robot",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy candle",
+  "expect": "candle",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy ladder",
+  "expect": "ladder",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy helmet",
+  "expect": "helmet",
+  "group": "copy"
+ },
+ {
+  "prompt": "copy basket",
+  "expect": "basket",
+  "group": "copy"
+ },
+ {
+  "prompt": "town of france",
+  "expect": "paris",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of spain",
+  "expect": "madrid",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of italy",
+  "expect": "rome",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of japan",
+  "expect": "tokyo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of egypt",
+  "expect": "cairo",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of peru",
+  "expect": "lima",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of syria",
+  "expect": "damascus",
+  "group": "capitals"
+ },
+ {
+  "prompt": "town of kenya",
+  "expect": "nairobi",
+  "group": "capitals"
+ },
+ {
+  "prompt": "offspring of dog",
+  "expect": "puppy",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of cat",
+  "expect": "kitten",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of cow",
+  "expect": "calf",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of horse",
+  "expect": "foal",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of sheep",
+  "expect": "lamb",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of goat",
+  "expect": "kid",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of bear",
+  "expect": "cub",
+  "group": "young"
+ },
+ {
+  "prompt": "offspring of deer",
+  "expect": "fawn",
+  "group": "young"
+ },
+ {
+  "prompt": "contrary of hot",
+  "expect": "cold",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of big",
+  "expect": "small",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of up",
+  "expect": "down",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of fast",
+  "expect": "slow",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of day",
+  "expect": "night",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of open",
+  "expect": "closed",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of wet",
+  "expect": "dry",
+  "group": "opposites"
+ },
+ {
+  "prompt": "contrary of full",
+  "expect": "empty",
+  "group": "opposites"
+ }
+]
