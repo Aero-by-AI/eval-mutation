@@ -311,6 +311,11 @@ The code is our own; no third-party file was copied.
 - [moe-scanner](https://github.com/Aero-by-AI/moe-scanner): look inside every expert of a GGUF model without loading it.
 - [weight-edits](https://github.com/Aero-by-AI/weight-edits): the editing methods as a small numpy library.
 
+## Updates
+
+- **27 Dec 2026:** License changed to MIT.
+- **26 Dec 2026:** First public version.
+
 ## Community
 
 Questions, results and ideas are welcome on the [Live weights Discord](https://discord.gg/Xqzf6Md7jb).
