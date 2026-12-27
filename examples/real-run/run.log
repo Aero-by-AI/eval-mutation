@@ -1,0 +1,20 @@
+Nothing to put back: there is no pending journal, or the model was loaded again since (loading brings back the weights of the file).
+96 mutants, up to 3232 questions.
+3 planned mutants left out (--skip).
+Continuing: 48 of 93 mutants were already measured.
+60 of 93 mutants done.
+70 of 93 mutants done.
+Resting 45 s, every weight back in place.
+80 of 93 mutants done.
+90 of 93 mutants done.
+Resting 45 s, every weight back in place.
+Battery: partial. Caught 3 of 5 (60%) of the real degradations.
+  subtle        3 of 5 (60%)
+  catastrophic  0 of 0 (n/a)
+  half 1 / 2    2 of 3 (67%) / 1 of 2 (50%)
+  random batteries of the same size: mean 54%, from 0% to 100% (20 drawn from the reference)
+  same, harm judged only by items outside the random battery: random 43%, yours 69%
+Mutants: 93 = 3 caught + 2 missed + 88 no degradation shown + 0 vanished.
+False alarms on 4 no-op runs: 0% at a drop of 1 item(s).
+Broken in the reference while the battery stayed silent: conhecimento (1 item breaks; 0 battery items), linguagem (1 item breaks; 0 battery items).
+3 planned mutants were left out on request (--skip), on 2 tensors: blk.35.attn_output.weight, blk.35.attn_q.weight. Nothing is known about damage there.
