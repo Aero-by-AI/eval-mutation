@@ -276,9 +276,9 @@ They build the toy model and check the plan, each kind of damage, the classes, t
 
 ## Credits
 
-### Made by Aero-by-AI
+### Made by Josué Iñaki Pico (Aero-by-AI)
 
-**eval-mutation** is created and maintained by [Aero-by-AI](https://github.com/Aero-by-AI). Editing the weights of a model in GPU memory while it runs is the idea by Aero-by-AI behind [live-weights](https://github.com/Aero-by-AI/live-weights), and this tool is built on it. These parts are our own work:
+**eval-mutation** is created and maintained by [Josué Iñaki Pico (Aero-by-AI)](https://github.com/Aero-by-AI). Editing the weights of a model in GPU memory while it runs is the idea by Josué Iñaki Pico (Aero-by-AI) behind [live-weights](https://github.com/Aero-by-AI/live-weights), and this tool is built on it. These parts are our own work:
 
 | Tool | What it does |
 | --- | --- |
@@ -301,7 +301,7 @@ The code is our own; no third-party file was copied.
 | The model of the real run | [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) by Qwen, converted to GGUF | Apache-2.0 |
 | The file format of the models | [GGUF](https://github.com/ggml-org/ggml), from ggml and llama.cpp | MIT |
 
-## Other tools by Aero-by-AI
+## Other tools by Josué Iñaki Pico (Aero-by-AI)
 
 - [live-weights](https://github.com/Aero-by-AI/live-weights): edit the weights of a model while it is running.
 - [partial-load](https://github.com/Aero-by-AI/partial-load): decide how much of a model is really loaded, while it runs.
@@ -354,4 +354,4 @@ Send more than 0.01 USDT: smaller amounts may not be credited.
 
 ## License
 
-[MIT](LICENSE). Copyright (C) 2026 Aero-by-AI.
+[MIT](LICENSE). Copyright (C) 2026 Josué Iñaki Pico (Aero-by-AI).
