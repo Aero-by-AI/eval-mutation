@@ -18,6 +18,14 @@
 
 [Why](#why) · [Result on a real model](#result-on-a-real-model) · [Quick start](#quick-start) · [Use it on a real engine](#use-it-on-a-real-engine) · [Safety](#safety-on-a-real-engine) · [Options](#options) · [How it works](#how-it-works) · [Limits](#limits) · [Not tested](#not-tested) · [Credits](#credits)
 
+<a id="about-the-method"></a>
+
+## About the method: exploratory experimentation
+
+The studies and tests in this repository are done by *exploratory experimentation*: they start from an initial concept, not from ready-made theory, and follow what the experiments show. You cannot reach a completely new place with a manual that already tells you what the road is like and how it works.
+
+So you will find fanciful names and analogies inside scientific parts, sometimes for things that already have a technical name. Here, for example, a *mutant* is the model with one tensor damaged. The name shows how the idea was explored. What supports each result is the measurements, controls and limits written next to it.
+
 ## Why
 
 People requantize, merge, prune and edit local models, run their usual questions, see the same score and move on. "The score did not change" only means something if those questions would have changed for a worse model. This measures that:
